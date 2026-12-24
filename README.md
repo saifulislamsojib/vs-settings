@@ -51,7 +51,6 @@
 <li>Cline</li>
 <li>YAML</li>
 <li>Error Lens</li>
-<li>Go</li>
 <li>Python</li>
 <li>Python Debugger</li>
 <li>Python Environments</li>
