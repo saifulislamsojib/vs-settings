@@ -12,6 +12,7 @@
 <li>ES JS Snippets</li>
 <li>ESLint</li>
 <li>GitLens — Git supercharged</li>
+<li>Git History</li>
 <li>Go</li>
 <li>Import Cost</li>
 <li>CodeRabbit</li>
@@ -40,7 +41,8 @@
 <li>Inline fold</li>
 <li>Competitive Programming Helper (cph)</li>
 <li>Turbo Console Log</li>
-<li>Windsurf Plugin (formerly Codeium)</li>
+<li>React Hooks Snippets</li>
+<li>Rainbow CSV</li>
 <li>GitHub Actions</li>
 <li>GitHub Copilot</li>
 <li>Prisma</li>
@@ -57,4 +59,9 @@
 <li>Pyrefly - Python Language Tooling</li>
 <li>PHP Intelephense</li>
 <li>PHP IntelliSense</li>
+<li>GraphQL: Language Feature Support</li>
+<li>EditorConfig</li>
+<li>Sort JSON objects</li>
+<li>Bito AI Code Reviews</li>
+<li>Cody: AI Code Assistant</li>
 </ol>
