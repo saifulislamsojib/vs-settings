@@ -1,6 +1,7 @@
 # vs-settings
 ## extentions
 <ol>
+<li>Biome</li>
 <li>C/C++ / clangd</li>
 <li>Code Runner</li>
 <li>Code Spell Checker</li>
@@ -8,13 +9,14 @@
 <li>Docker</li>
 <li>Container Tools</li>
 <li>Kubernetes</li>
-<li>ES7+ React/Redux/React-Native snippets / Reactjs code snippets</li>
+<li>ES JS Snippets</li>
 <li>ESLint</li>
 <li>GitLens — Git supercharged</li>
 <li>Go</li>
 <li>Import Cost</li>
 <li>CodeRabbit</li>
 <li>Codex – OpenAI’s coding agent</li>
+<li>Google Antigravity</li>
 <li>IntelliSense for CSS class names in HTML / HTML CSS Support</li>
 <li>Kilo Code</li>
 <li>Kimi Code</li>
