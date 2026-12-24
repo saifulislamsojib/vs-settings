@@ -61,6 +61,7 @@
 <li>Django</li>
 <li>Python Indent</li>
 <li>autoDocstring - Python Docstring Generator</li>
+<li>indent-rainbow</li>
 <li>PHP Intelephense</li>
 <li>PHP IntelliSense</li>
 <li>GraphQL: Language Feature Support</li>
