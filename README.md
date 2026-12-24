@@ -64,4 +64,7 @@
 <li>Sort JSON objects</li>
 <li>Bito AI Code Reviews</li>
 <li>Cody: AI Code Assistant</li>
+<li>Dependi</li>
+<li>rust-analyzer</li>
+<li>Even Better TOML</li>
 </ol>
