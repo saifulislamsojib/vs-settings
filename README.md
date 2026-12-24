@@ -54,9 +54,13 @@
 <li>YAML</li>
 <li>Error Lens</li>
 <li>Python</li>
+<li>Pylance</li>
 <li>Python Debugger</li>
 <li>Python Environments</li>
 <li>Pyrefly - Python Language Tooling</li>
+<li>Django</li>
+<li>Python Indent</li>
+<li>autoDocstring - Python Docstring Generator</li>
 <li>PHP Intelephense</li>
 <li>PHP IntelliSense</li>
 <li>GraphQL: Language Feature Support</li>
